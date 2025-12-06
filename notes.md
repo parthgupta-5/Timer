@@ -1,0 +1,1 @@
+let seconds = input.value; , takes input in the box and stores it

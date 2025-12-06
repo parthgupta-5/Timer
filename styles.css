@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #f7f8fa;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Minimal clean card */
+.card {
+    background: #ffffff;
+    padding: 24px;
+    width: 290px;
+    border-radius: 12px;
+    border: 1px solid #e3e6eb;
+}
+
+.title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 18px;
+    text-align: center;
+    color: #222;
+}
+
+.input-box {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    border: 1px solid #d0d5dd;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+/* Buttons small & neat */
+.button-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+}
+
+.btn {
+    flex: 1;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 1px solid #d0d5dd;
+    background: #fff;
+    cursor: pointer;
+    transition: 0.15s;
+}
+
+.btn:hover {
+    background: #f1f1f1;
+}
+
+.stop {
+    color: #d93a3a;
+    border-color: #d93a3a;
+}
+
+.stop:hover {
+    background: #ffe7e7;
+}
+
+/* Display text SMALLER and not ugly */
+.display {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 500;
+    color: #333;
+    margin-top: 18px;
+}
